@@ -1,7 +1,7 @@
 url: $SITE_PIC
-status: up
-code: 200
-responseTime: 711
-lastUpdated: 2026-12-03T22:17:39.698Z
+status: down
+code: 502
+responseTime: 627
+lastUpdated: 2026-12-04T09:18:24.205Z
 startTime: 2022-09-16T13:36:49.000Z
 generator: Upptime <https://github.com/upptime/upptime>
